@@ -1,0 +1,207 @@
+/* ============================================================
+   style.css
+   Theme: Singapore National Travel Website
+   Description: Centralized styling for layout, colors, and UI
+   ============================================================ */
+
+
+/* ===================== COLOR VARIABLES ===================== */
+/* Using CSS variables for consistent theming across the site */
+
+:root {
+
+    /* National / Primary Colors */
+    --primary-red: #EE2E2F;       /* Singapore Red – Call-to-actions, highlights */
+    --primary-white: #FFFFFF;     /* White – Backgrounds and text contrast */
+
+    /* Supporting Colors */
+    --secondary-blue: #154360;    /* Dark Blue – Navigation, footer, headings */
+    --accent-gold: #FFD700;       /* Gold – Accent highlights and emphasis */
+
+    /* Neutral Colors */
+    --background-main: #f7f5f2;   /* Light neutral background */
+    --text-dark: #333;            /* Main text color */
+    --text-muted: #6c757d;        /* Muted / secondary text */
+}
+
+
+/* ===================== GLOBAL STYLES ===================== */
+/* General typography and body layout settings */
+
+body {
+    background-color: var(--background-main);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.heading-custom {
+    color: var(--secondary-blue); /* Used for section headings */
+    font-weight: 700;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 600;
+}
+
+
+/* ===================== NAVIGATION BAR ===================== */
+/* Styling for the top navigation menu */
+
+.navbar {
+    background-color: var(--secondary-blue) !important;
+    border-bottom: 3px solid var(--primary-red);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary-white) !important;
+}
+
+.nav-link {
+    color: var(--primary-white) !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--accent-gold) !important;
+}
+
+
+/* ===================== BUTTON STYLES ===================== */
+/* Custom buttons used for calls-to-action */
+
+.btn-custom {
+    background-color: var(--primary-red);
+    color: var(--primary-white);
+    border: none;
+    border-radius: 25px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-custom:hover {
+    background-color: #C52727; /* Darker red on hover */
+    color: var(--primary-white);
+    transform: translateY(-2px);
+}
+
+.btn-outline-custom {
+    color: var(--primary-red);
+    border-color: var(--primary-red);
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+
+.btn-outline-custom:hover {
+    background-color: var(--primary-red);
+    color: var(--primary-white);
+}
+
+
+/* ===================== CARD COMPONENTS ===================== */
+/* Used for featured destinations and content cards */
+
+.card-custom {
+    background-color: var(--primary-white);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s;
+}
+
+/* Card hover animations are enhanced using JavaScript (script.js) */
+
+
+/* ===================== HERO SECTION ===================== */
+/* Large banner section on the homepage */
+
+.home-hero {
+    /* Background image with dark overlay for readability */
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.7),
+        rgba(0, 0, 0, 0.7)
+    ),
+    url('images/hero-singapore2.jpg');
+
+    /* Center and scale background image properly */
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--primary-white);
+}
+
+.home-hero .display-2 {
+    font-size: 4.5rem;
+    font-weight: 900;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+}
+
+
+/* ===================== HERO TEXT ACCENTS ===================== */
+/* Highlighted words in hero headline */
+
+.hero-accent-1 {
+    color: var(--primary-red);
+}
+
+.hero-accent-2 {
+    color: var(--accent-gold);
+}
+
+
+/* ===================== CARD IMAGES ===================== */
+/* Ensures images fit properly inside cards */
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+/* ===================== CARD ANIMATION SUPPORT ===================== */
+/* Smooth animation support for hover effects */
+
+.card-custom {
+    transition: all 0.3s ease-in-out;
+}
+
+
+/* ===================== INQUIRE PAGE STYLES ===================== */
+/* Background and layout styling for the inquiry page */
+
+.inquire-page-body {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.4),
+        rgba(0, 0, 0, 0.4)
+    ),
+    url('images/mbs1.jpg');
+
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 80px; /* Space for sticky navbar */
+}
+
+.inquire-container-sm {
+    max-width: 650px;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
