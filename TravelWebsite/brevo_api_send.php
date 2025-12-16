@@ -1,6 +1,6 @@
 <?php
 
-const BREVO_API_KEY = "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";
+const BREVO_API_KEY = 'YOUR_BREVO_API_KEY_HERE';
 // The verified sender email address.
 const SENDER_EMAIL = "r0nspenus@gmail.com"; 
 const SENDER_NAME = "Singapore Explorer"; 
